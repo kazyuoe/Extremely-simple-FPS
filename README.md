@@ -2,9 +2,9 @@
   <img src="https://github.com/user-attachments/assets/d5b3624e-c468-4cf8-8abe-7f3f381e92b0" width="48%" alt="Gameplay Screenshot" />
   <img src="https://github.com/user-attachments/assets/7ea89a62-6285-4454-8965-169af226d6ce" width="48%" alt="Respawn Screen" />
 </p>
-.NET 10
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)
 
-[![License: Beerware](https://shields.io)](./LICENSE)
+[![License: Beerware](https://img.shields.io/badge/License-Beerware-yellow.svg)](./LICENSE)
 
 ## 概要
 全員敵です
